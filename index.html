@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#0b0b10">
+  <title>Oathbound — The Ashen Crown</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="Oathbound home"><span class="sigil">✦</span><span>OATHBOUND<small>THE ASHEN CROWN</small></span></a>
+      <div class="chapter"><span class="chapter-line"></span><span>THE OLD KINGDOM · YEAR 912</span><span class="chapter-line"></span></div>
+      <button class="sound-button" id="soundBtn" aria-label="Toggle sound"><span class="sound-icon">♪</span><span class="sound-label">SOUND ON</span></button>
+    </header>
+    <section class="game-frame" aria-label="Oathbound game">
+      <canvas id="game" aria-label="Top-down dark fantasy arena game"></canvas>
+      <div class="vignette"></div>
+      <div class="hud" id="hud" hidden>
+        <div class="hud-top">
+          <div class="player-card">
+            <div class="crest">✦</div>
+            <div class="vitals"><div class="name-row"><span>THE WAYFARER</span><span id="hpText">100 / 100</span></div><div class="health-track"><div class="health-fill" id="healthFill"></div></div><div class="sub-row"><span>✦ <b id="oathCount">0</b> OATHS</span><span id="waveLabel">I — THE OUTER KEEP</span></div></div>
+          </div>
+          <div class="objective"><span class="objective-mark">✧</span><span id="objectiveText">BREAK THE KEEPERS</span></div>
+        </div>
+        <div class="boss-wrap" id="bossWrap" hidden><div class="boss-title"><span>THE ASHEN KNIGHT</span><span id="bossHpText">—</span></div><div class="boss-track"><div class="boss-fill" id="bossFill"></div></div></div>
+        <div class="toast" id="toast"></div>
+        <div class="bottom-hud"><span class="tip-key">WASD</span><span>MOVE</span><i></i><span class="tip-key">CLICK / SPACE</span><span>STRIKE</span><i></i><span class="tip-key">SHIFT</span><span>DASH</span><span class="control-note">A sworn beast fights at your side.</span></div>
+      </div>
+      <div class="overlay intro" id="intro">
+        <div class="intro-copy">
+          <div class="eyebrow"><span></span> A DARK FANTASY ARCADE <span></span></div>
+          <h1>Oath<span>bound</span></h1>
+          <p class="subtitle">THE ASHEN CROWN</p>
+          <div class="intro-rule"><span>✦</span></div>
+          <p class="story">Dragons scour the old kingdom. Knights have forgotten their vows.<br>Prove your strength, and even the Ashen Knight shall kneel.</p>
+          <button class="primary-button" id="startBtn">ENTER THE KEEP <span>→</span></button>
+          <p class="controls-hint">WASD to move <b>·</b> Click or SPACE to strike <b>·</b> SHIFT to dash</p>
+        </div>
+        <div class="edition">A TALE OF STEEL &amp; SUBMISSION <span>◆</span> NO. 01</div>
+      </div>
+      <div class="overlay result" id="result" hidden>
+        <div class="result-sigil">✦</div><p class="eyebrow" id="resultEyebrow">THE OATH IS SEALED</p><h2 id="resultTitle">A KING IS CROWNED</h2><p class="result-copy" id="resultCopy"></p><button class="primary-button" id="againBtn">PLAY AGAIN <span>→</span></button>
+      </div>
+      <div class="mobile-controls" id="mobileControls" hidden>
+        <div class="dpad"><button data-dir="up" aria-label="Move up">▲</button><div><button data-dir="left" aria-label="Move left">◀</button><button data-dir="down" aria-label="Move down">▼</button><button data-dir="right" aria-label="Move right">▶</button></div></div>
+        <div class="mobile-actions"><button id="mobileDash" aria-label="Dash">DASH</button><button id="mobileAttack" aria-label="Attack">STRIKE</button></div>
+      </div>
+    </section>
+    <footer class="page-footer"><span>© THE ASHEN CHRONICLES</span><span class="footer-center">“Kneel, and I shall make you more than a monster.”</span><span>BEST PLAYED WITH SOUND <span class="dot">●</span></span></footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
