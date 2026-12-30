@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101510" />
+    <meta name="description" content="The Forsaken Kingdom — a dark fantasy action RPG" />
+    <title>The Forsaken Kingdom</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script type="module" crossorigin src="/assets/index-CKvUyWsH.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CNvkQRzF.css">
+  </head>
+  <body>
+    <div id="game-root">
+      <canvas id="game"></canvas>
+      <div id="vignette"></div>
+      <header class="topline"><div class="sigil">✦</div><span>THE FORSAKEN KINGDOM</span><i></i><small>THE GREY MARCHES</small></header>
+      <section id="hud" class="hud">
+        <div class="vitals"><div class="portrait"><span>♜</span></div><div class="bars">
+          <div class="bar health"><i id="health-fill"></i><label><b id="health-text">420</b><em> / 420</em></label></div>
+          <div class="bar focus"><i id="focus-fill"></i></div>
+          <div class="bar stamina"><i id="stamina-fill"></i></div>
+        </div></div>
+        <div class="region"><span>THE GREY MARCHES</span><b>Forgotten Forest</b><i></i></div>
+        <div class="souls"><span>◈</span><b id="souls-count">0</b><small>ASHEN MARKS</small></div>
+        <div class="boss-hud" id="boss-hud"><div class="boss-name"><span>THE HOLLOW WARDEN</span><small>THE LAST SENTINEL</small></div><div class="boss-bar"><i id="boss-fill"></i></div></div>
+        <div class="prompt" id="prompt"></div>
+        <div class="bottom-left"><div class="quickslot"><div class="flask-icon">♨</div><b id="flask-count">3</b><small>ESTUS FLASK</small></div><div class="weapon-slot"><div class="weapon-glyph">⚔</div><div><b id="weapon-name">Ashen Longsword</b><small id="weapon-type">STRAIGHT SWORD · +1</small></div><span>1</span></div><div class="quickslot spell-slot"><div class="spell-icon">✧</div><small>EMBER<br>BURST</small><span>2</span></div></div>
+        <div class="controls-hint"><span>WASD</span> Move <span>Q</span> Evade <span>F</span> Lock-on <span>Tab</span> Satchel</div>
+      </section>
+      <div id="lock-marker" class="lock-marker">◇</div>
+      <div id="toast" class="toast"></div>
+      <div id="intro" class="overlay intro">
+        <div class="intro-content"><div class="intro-kicker"><i></i> A TALE OF ASH AND OATH <i></i></div><h1>THE<br><em>FORSAKEN</em><br>KINGDOM</h1><p>Where the old light dies, an oath still burns.</p><button id="begin" class="ornate-button"><span>ENTER THE GREY MARCHES</span><b>→</b></button><div class="intro-foot">A SOULS-LIKE ACTION RPG <span>•</span> BEST EXPERIENCED WITH HEADPHONES</div></div>
+        <div class="intro-side"><div class="side-mark">✦</div><p>THE KING IS DEAD.<br>THE WOODS REMEMBER.</p><small>PRESS TO BEGIN YOUR PILGRIMAGE</small></div>
+      </div>
+      <div id="menu" class="overlay menu hidden"><div class="menu-panel"><button class="close-menu" id="close-menu">×</button><div class="menu-kicker">PILGRIM'S SATCHEL</div><h2 id="menu-title">Inventory</h2><nav class="tabs"><button class="active" data-tab="inventory">Inventory</button><button data-tab="character">Character</button><button data-tab="journal">Journal</button><button data-tab="settings">Settings</button></nav><div id="menu-content"></div><div class="menu-footer">WASD / ARROWS TO SELECT <span>•</span> ESC TO CLOSE</div></div></div>
+      <div id="death" class="overlay death hidden"><div><div class="death-mark">✦</div><h2>YOU DIED</h2><p>The forest claims another oath.</p><button id="respawn" class="ornate-button"><span>RETURN TO THE LAST SHRINE</span><b>→</b></button></div></div>
+      <div id="victory" class="overlay death hidden"><div><div class="death-mark gold">✦</div><h2>OATH FULFILLED</h2><p>The Warden's vigil is ended. The road to the kingdom lies open.</p><button id="victory-continue" class="ornate-button"><span>CONTINUE YOUR PILGRIMAGE</span><b>→</b></button></div></div>
+      <div id="loading" class="loading"><span>✦</span><small>THE WOODS ARE WAKING</small></div>
+    </div>
+  </body>
+</html>
